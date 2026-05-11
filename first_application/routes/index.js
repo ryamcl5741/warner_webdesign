@@ -12,7 +12,7 @@ router.get('/', function (req, res, next) {
   ];
 
   // create a name
-  var myname = "Your Name";
+  var myname = "Ryan Mclean";
 
   res.render('index', {
     title: 'Favorite Places',
